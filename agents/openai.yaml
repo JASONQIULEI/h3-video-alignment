@@ -1,0 +1,6 @@
+interface:
+  display_name: "H3 视频创意对齐"
+  short_description: "在30秒内对齐故事、画面、人物表演、动作、音频与时间轴"
+  default_prompt: "使用 $h3-video-alignment 把这个故事对齐成一份可确认锁定的30秒H3视频创意单。"
+policy:
+  allow_implicit_invocation: false
